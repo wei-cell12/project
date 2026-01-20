@@ -1,0 +1,821 @@
+
+// 全局样式 - 适老化设计优先
+
+// 重置样式
+page {
+  background-color: #F5F5F5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', SimSun, sans-serif;
+  font-size: 32rpx;
+  color: #333333;
+  line-height: 1.6;
+}
+
+// 通用容器样式
+.container {
+  padding: 30rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+// 适老化文字样式
+.text-extra-large {
+  font-size: 40rpx;
+  font-weight: bold;
+}
+
+.text-large {
+  font-size: 36rpx;
+  font-weight: 500;
+}
+
+.text-medium {
+  font-size: 32rpx;
+}
+
+.text-small {
+  font-size: 28rpx;
+}
+
+.text-mini {
+  font-size: 24rpx;
+}
+
+// 适老化按钮样式
+.btn-extra-large {
+  height: 120rpx;
+  font-size: 40rpx;
+  border-radius: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.15);
+}
+
+.btn-large {
+  height: 100rpx;
+  font-size: 36rpx;
+  border-radius: 50rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.15);
+}
+
+.btn-medium {
+  height: 80rpx;
+  font-size: 32rpx;
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+.btn-small {
+  height: 60rpx;
+  font-size: 28rpx;
+  border-radius: 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 按钮颜色变体
+.btn-primary {
+  background-color: #FF6B6B;
+  color: #FFFFFF;
+}
+
+.btn-success {
+  background-color: #4CAF50;
+  color: #FFFFFF;
+}
+
+.btn-warning {
+  background-color: #FF9800;
+  color: #FFFFFF;
+}
+
+.btn-error {
+  background-color: #F44336;
+  color: #FFFFFF;
+}
+
+.btn-info {
+  background-color: #2196F3;
+  color: #FFFFFF;
+}
+
+.btn-disabled {
+  background-color: #EEEEEE;
+  color: #CCCCCC;
+}
+
+// 适老化卡片样式
+.card {
+  background-color: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.card-large {
+  background-color: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+// 适老化列表样式
+.list-item {
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.list-item-large {
+  background-color: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin-bottom: 30rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+// 适老化输入框样式
+.input-large {
+  height: 100rpx;
+  font-size: 36rpx;
+  padding: 0 30rpx;
+  border-radius: 50rpx;
+  border: 2rpx solid #EEEEEE;
+  background-color: #FFFFFF;
+}
+
+.input-medium {
+  height: 80rpx;
+  font-size: 32rpx;
+  padding: 0 30rpx;
+  border-radius: 40rpx;
+  border: 2rpx solid #EEEEEE;
+  background-color: #FFFFFF;
+}
+
+// 适老化间距类
+.mt-extra-large {
+  margin-top: 60rpx;
+}
+
+.mt-large {
+  margin-top: 40rpx;
+}
+
+.mt-medium {
+  margin-top: 30rpx;
+}
+
+.mt-small {
+  margin-top: 20rpx;
+}
+
+.mt-mini {
+  margin-top: 10rpx;
+}
+
+.mb-extra-large {
+  margin-bottom: 60rpx;
+}
+
+.mb-large {
+  margin-bottom: 40rpx;
+}
+
+.mb-medium {
+  margin-bottom: 30rpx;
+}
+
+.mb-small {
+  margin-bottom: 20rpx;
+}
+
+.mb-mini {
+  margin-bottom: 10rpx;
+}
+
+// 适老化高对比度样式
+.high-contrast {
+  filter: contrast(1.2);
+}
+
+.text-primary {
+  color: #333333;
+}
+
+.text-secondary {
+  color: #666666;
+}
+
+.text-auxiliary {
+  color: #999999;
+}
+
+.text-placeholder {
+  color: #CCCCCC;
+}
+
+// 适老化图标样式
+.icon-large {
+  width: 60rpx;
+  height: 60rpx;
+}
+
+.icon-medium {
+  width: 48rpx;
+  height: 48rpx;
+}
+
+.icon-small {
+  width: 36rpx;
+  height: 36rpx;
+}
+
+// 适老化布局样式
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-start {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.flex-end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+// 适老化网格布局
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20rpx;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 15rpx;
+}
+
+// 适老化动画
+.slow-transition {
+  transition: all 0.8s ease-out;
+}
+
+.medium-transition {
+  transition: all 0.5s ease-out;
+}
+
+.fast-transition {
+  transition: all 0.3s ease-out;
+}
+
+// 适老化紧急按钮样式
+.emergency-btn {
+  background-color: #F44336;
+  color: #FFFFFF;
+  height: 140rpx;
+  width: 140rpx;
+  border-radius: 70rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  font-weight: bold;
+  box-shadow: 0 6rpx 20rpx rgba(244, 67, 54, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.emergency-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+}
+
+// 适老化语音按钮样式
+.voice-btn {
+  background-color: #2196F3;
+  color: #FFFFFF;
+  height: 120rpx;
+  width: 120rpx;
+  border-radius: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(33, 150, 243, 0.3);
+}
+
+.voice-btn.recording {
+  background-color: #F44336;
+  animation: voice-recording 1.5s infinite;
+}
+
+@keyframes voice-recording {
+  0% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 20rpx rgba(244, 67, 54, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0);
+  }
+}
+
+// 适老化标签样式
+.tag {
+  display: inline-block;
+  padding: 10rpx 20rpx;
+  border-radius: 30rpx;
+  font-size: 24rpx;
+  background-color: #F5F5F5;
+  color: #666666;
+}
+
+.tag-large {
+  display: inline-block;
+  padding: 15rpx 30rpx;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  background-color: #F5F5F5;
+  color: #666666;
+}
+
+.tag-primary {
+  background-color: #FF6B6B;
+  color: #FFFFFF;
+}
+
+.tag-success {
+  background-color: #4CAF50;
+  color: #FFFFFF;
+}
+
+.tag-warning {
+  background-color: #FF9800;
+  color: #FFFFFF;
+}
+
+.tag-error {
+  background-color: #F44336;
+  color: #FFFFFF;
+}
+
+.tag-info {
+  background-color: #2196F3;
+  color: #FFFFFF;
+}
+
+// 适老化分割线
+.divider {
+  height: 2rpx;
+  background-color: #EEEEEE;
+  margin: 30rpx 0;
+}
+
+.divider-thick {
+  height: 4rpx;
+  background-color: #EEEEEE;
+  margin: 40rpx 0;
+}
+
+// 适老化头像样式
+.avatar-large {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 60rpx;
+}
+
+.avatar-medium {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 40rpx;
+}
+
+.avatar-small {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 30rpx;
+}
+
+// 适老化徽章样式
+.badge {
+  position: absolute;
+  top: -10rpx;
+  right: -10rpx;
+  background-color: #F44336;
+  color: #FFFFFF;
+  font-size: 20rpx;
+  padding: 4rpx 10rpx;
+  border-radius: 20rpx;
+  min-width: 32rpx;
+  text-align: center;
+  line-height: 1.2;
+}
+
+// 适老化步骤条样式
+.step-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+
+.step-number {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 30rpx;
+  background-color: #FF6B6B;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-right: 20rpx;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 10rpx;
+}
+
+.step-desc {
+  font-size: 28rpx;
+  color: #666666;
+}
+
+// 适老化时间轴样式
+.timeline-item {
+  position: relative;
+  padding-left: 60rpx;
+  margin-bottom: 40rpx;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 20rpx;
+  top: 40rpx;
+  width: 20rpx;
+  height: 20rpx;
+  border-radius: 10rpx;
+  background-color: #FF6B6B;
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  left: 29rpx;
+  top: 60rpx;
+  width: 2rpx;
+  height: calc(100% + 20rpx);
+  background-color: #EEEEEE;
+}
+
+.timeline-item:last-child::after {
+  display: none;
+}
+
+.timeline-time {
+  font-size: 24rpx;
+  color: #999999;
+  margin-bottom: 10rpx;
+}
+
+.timeline-content {
+  font-size: 28rpx;
+  color: #333333;
+}
+
+// 适老化评分样式
+.rating {
+  display: flex;
+  align-items: center;
+}
+
+.rating-star {
+  color: #FFD700;
+  font-size: 40rpx;
+  margin-right: 10rpx;
+}
+
+.rating-score {
+  font-size: 32rpx;
+  color: #333333;
+  margin-left: 10rpx;
+}
+
+// 适老化进度条样式
+.progress-bar {
+  height: 20rpx;
+  background-color: #EEEEEE;
+  border-radius: 10rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #FF6B6B;
+  border-radius: 10rpx;
+}
+
+// 适老化开关样式
+.switch {
+  width: 100rpx;
+  height: 60rpx;
+  background-color: #CCCCCC;
+  border-radius: 30rpx;
+  position: relative;
+  transition: all 0.3s ease-out;
+}
+
+.switch.active {
+  background-color: #FF6B6B;
+}
+
+.switch-handle {
+  width: 50rpx;
+  height: 50rpx;
+  background-color: #FFFFFF;
+  border-radius: 25rpx;
+  position: absolute;
+  top: 5rpx;
+  left: 5rpx;
+  transition: all 0.3s ease-out;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.2);
+}
+
+.switch.active .switch-handle {
+  left: 45rpx;
+}
+
+// 适老化滑块样式
+.slider {
+  width: 100%;
+  height: 10rpx;
+  background-color: #EEEEEE;
+  border-radius: 5rpx;
+  position: relative;
+}
+
+.slider-track {
+  height: 100%;
+  background-color: #FF6B6B;
+  border-radius: 5rpx;
+}
+
+.slider-thumb {
+  width: 40rpx;
+  height: 40rpx;
+  background-color: #FFFFFF;
+  border-radius: 20rpx;
+  position: absolute;
+  top: -15rpx;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.2);
+}
+
+// 适老化弹窗样式
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background-color: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin: 40rpx;
+  max-width: 600rpx;
+  width: calc(100% - 80rpx);
+  box-shadow: 0 10rpx 40rpx rgba(0, 0, 0, 0.2);
+}
+
+.modal-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+
+.modal-body {
+  font-size: 32rpx;
+  color: #333333;
+  margin-bottom: 40rpx;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-btn {
+  flex: 1;
+  height: 80rpx;
+  font-size: 32rpx;
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 10rpx;
+}
+
+// 适老化提示框样式
+.toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #FFFFFF;
+  padding: 30rpx 40rpx;
+  border-radius: 20rpx;
+  font-size: 32rpx;
+  z-index: 10000;
+  max-width: 80%;
+  text-align: center;
+}
+
+.toast-success {
+  background-color: rgba(76, 175, 80, 0.9);
+}
+
+.toast-error {
+  background-color: rgba(244, 67, 54, 0.9);
+}
+
+.toast-warning {
+  background-color: rgba(255, 152, 0, 0.9);
+}
+
+.toast-info {
+  background-color: rgba(33, 150, 243, 0.9);
+}
+
+// 适老化加载样式
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx;
+}
+
+.loading-spinner {
+  width: 80rpx;
+  height: 80rpx;
+  border: 8rpx solid #EEEEEE;
+  border-top: 8rpx solid #FF6B6B;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20rpx;
+}
+
+.loading-text {
+  font-size: 28rpx;
+  color: #666666;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+// 适老化空状态样式
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80rpx 40rpx;
+}
+
+.empty-icon {
+  width: 120rpx;
+  height: 120rpx;
+  margin-bottom: 30rpx;
+  opacity: 0.5;
+}
+
+.empty-text {
+  font-size: 32rpx;
+  color: #999999;
+  text-align: center;
+  line-height: 1.6;
+}
+
+// 适老化错误状态样式
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80rpx 40rpx;
+}
+
+.error-icon {
+  width: 120rpx;
+  height: 120rpx;
+  margin-bottom: 30rpx;
+  color: #F44336;
+}
+
+.error-text {
+  font-size: 32rpx;
+  color: #666666;
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 40rpx;
+}
+
+.error-btn {
+  height: 80rpx;
+  font-size: 32rpx;
+  border-radius: 40rpx;
+  padding: 0 40rpx;
+  background-color: #FF6B6B;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,38 @@
+{
+  "id": "laoren-guanhuai",
+  "displayName": "银发守护者",
+  "version": "1.0.0",
+  "description": "银发守护者是一个专为老人提供关怀服务的平台，兼具人文关怀和安全保障功能，让老年生活更美好",
+  "keywords": [
+    "老人关怀",
+    "养老服务",
+    "安全保障",
+    "人文关怀",
+    "银发守护者"
+],
+  "main": "main.js",
+  "dependencies": {
+    "elderly-ui": "file:./uni_modules/elderly-ui",
+    "echarts": "^5.4.3"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run serve",
+    "serve": "uni serve",
+    "build": "uni build",
+    "build:h5": "uni build --platform h5",
+    "build:mp-weixin": "uni build --platform mp-weixin"
+  },
+  "author": "三个臭皮匠",
+  "license": "Apache2.0",
+  "repository": "",
+  "name": "laoren-guanhuai",
+  "engines": {
+    "HBuilderX": "^3.1.2",
+    "uni-app": "^4.36",
+    "uni-app-x": ""
+  },
+
+
+}

@@ -1,0 +1,549 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "银发守护者",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/safety/safety",
+			"style": {
+				"navigationBarTitleText": "安全监护",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/service/service",
+			"style": {
+				"navigationBarTitleText": "生活服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/care/care",
+			"style": {
+				"navigationBarTitleText": "人文关怀",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/user",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/emergency/emergency",
+			"style": {
+				"navigationBarTitleText": "紧急呼叫",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/health",
+			"style": {
+				"navigationBarTitleText": "健康监测",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/dailyhelp/dailyhelp",
+			"style": {
+				"navigationBarTitleText": "日常帮助",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/convenience/convenience",
+			"style": {
+				"navigationBarTitleText": "便民服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/companion/companion",
+			"style": {
+				"navigationBarTitleText": "情感陪伴",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/activity/activity",
+			"style": {
+				"navigationBarTitleText": "活动社区",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/medication",
+			"style": {
+				"navigationBarTitleText": "用药提醒",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/add-medication",
+			"style": {
+				"navigationBarTitleText": "添加用药提醒",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/safety/emergency",
+			"style": {
+				"navigationBarTitleText": "紧急救援",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/safety/monitor",
+			"style": {
+				"navigationBarTitleText": "居家安全监测",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/safety/anti-fraud",
+			"style": {
+				"navigationBarTitleText": "防诈骗服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/companion/companion-service",
+			"style": {
+				"navigationBarTitleText": "陪伴服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/companion/university",
+			"style": {
+				"navigationBarTitleText": "老年大学线上课堂",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/companion/activities",
+			"style": {
+				"navigationBarTitleText": "文体活动组织",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/web-view/web-view",
+			"style": {
+				"navigationBarTitleText": "网页浏览",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/webview/webview",
+			"style": {
+				"navigationBarTitleText": "活动详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/legal/legal-consultation",
+			"style": {
+				"navigationBarTitleText": "法律咨询服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/legal/policy-interpretation",
+			"style": {
+				"navigationBarTitleText": "政策解读服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/profile",
+			"style": {
+				"navigationBarTitleText": "个人资料",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/services",
+			"style": {
+				"navigationBarTitleText": "我的服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/contacts",
+			"style": {
+				"navigationBarTitleText": "紧急联系人",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/orders",
+			"style": {
+				"navigationBarTitleText": "我的订单",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/guide",
+			"style": {
+				"navigationBarTitleText": "使用指南",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/feedback",
+			"style": {
+				"navigationBarTitleText": "意见反馈",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/service",
+			"style": {
+				"navigationBarTitleText": "客服中心",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/about",
+			"style": {
+				"navigationBarTitleText": "关于我们",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/font-size",
+			"style": {
+				"navigationBarTitleText": "字体大小",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/privacy",
+			"style": {
+				"navigationBarTitleText": "隐私政策",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/notification-settings",
+			"style": {
+				"navigationBarTitleText": "通知设置",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/login/quick-login",
+			"style": {
+				"navigationBarTitleText": "快速登录",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationBarTitleText": "注册",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/login/forget-password",
+			"style": {
+				"navigationBarTitleText": "忘记密码",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/user/agreement",
+			"style": {
+				"navigationBarTitleText": "用户协议",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/monitor",
+			"style": {
+				"navigationBarTitleText": "健康监测",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/profile",
+			"style": {
+				"navigationBarTitleText": "健康档案",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/consultation",
+			"style": {
+				"navigationBarTitleText": "在线问诊",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/add-device",
+			"style": {
+				"navigationBarTitleText": "添加设备",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/set-alert",
+			"style": {
+				"navigationBarTitleText": "提醒设置",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/health-report",
+			"style": {
+				"navigationBarTitleText": "健康报告",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/online-consultation",
+			"style": {
+				"navigationBarTitleText": "在线咨询",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/doctors",
+			"style": {
+				"navigationBarTitleText": "医生列表",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/consultation-detail",
+			"style": {
+				"navigationBarTitleText": "咨询详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/consultation-history",
+			"style": {
+				"navigationBarTitleText": "咨询历史",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/department-doctors",
+			"style": {
+				"navigationBarTitleText": "科室医生",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/departments",
+			"style": {
+				"navigationBarTitleText": "科室列表",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/doctor-detail",
+			"style": {
+				"navigationBarTitleText": "医生详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/add-medication-reminder",
+			"style": {
+				"navigationBarTitleText": "添加用药提醒",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/blood-sugar-detail",
+			"style": {
+				"navigationBarTitleText": "血糖详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/heart-rate-detail",
+			"style": {
+				"navigationBarTitleText": "心率详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/medication-history",
+			"style": {
+				"navigationBarTitleText": "用药历史",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/edit-medication-reminder",
+			"style": {
+				"navigationBarTitleText": "编辑用药提醒",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/add-health-check-reminder",
+			"style": {
+				"navigationBarTitleText": "添加体检提醒",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/edit-health-check-reminder",
+			"style": {
+				"navigationBarTitleText": "编辑体检提醒",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/blood-pressure-detail",
+			"style": {
+				"navigationBarTitleText": "血压详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/sleep-detail",
+			"style": {
+				"navigationBarTitleText": "睡眠详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/sleep-history",
+			"style": {
+				"navigationBarTitleText": "睡眠历史",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/sleep-record-detail",
+			"style": {
+				"navigationBarTitleText": "睡眠记录详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/add-sleep-data",
+			"style": {
+				"navigationBarTitleText": "添加睡眠数据",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/blood-pressure-record-detail",
+			"style": {
+				"navigationBarTitleText": "血压记录详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/medication-record-detail",
+			"style": {
+				"navigationBarTitleText": "用药记录详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/heart-rate-record-detail",
+			"style": {
+				"navigationBarTitleText": "心率记录详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/blood-sugar-record-detail",
+			"style": {
+				"navigationBarTitleText": "血糖记录详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/health/medication-store",
+			"style": {
+				"navigationBarTitleText": "药品商城",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/service/meal",
+			"style": {
+				"navigationBarTitleText": "助餐服务",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/service/errand",
+			"style": {
+				"navigationBarTitleText": "生活代办",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/service/bath",
+			"style": {
+				"navigationBarTitleText": "助浴助行",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/service/housekeeping",
+			"style": {
+				"navigationBarTitleText": "家政服务",
+				"enablePullDownRefresh": false
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "银发守护者",
+		"navigationBarBackgroundColor": "#FF6B6B",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#FF6B6B",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/safety/safety",
+				"text": "安全"
+			},
+			{
+				"pagePath": "pages/service/service",
+				"text": "服务"
+			},
+			{
+				"pagePath": "pages/care/care",
+				"text": "关怀"
+			},
+			{
+				"pagePath": "pages/user/user",
+				"text": "我的"
+			}
+		]
+	}
+}
